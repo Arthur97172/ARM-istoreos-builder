@@ -137,6 +137,19 @@ jobs:
         # 这里的解压目录匹配官方默认生成的文件夹名
         mv istoreos-imagebuilder-* imagebuilder
 
+    - name: 🗑️ 移除 ImageBuilder 内置 taskd
+      run: |
+        cd imagebuilder
+
+        echo "=== 检查 taskd 内置配置 ==="
+        grep -n -i "taskd" .config || true
+
+        sed -i '/^CONFIG_PACKAGE_luci-app-taskd=y$/d' .config
+        sed -i '/^CONFIG_PACKAGE_taskd=y$/d' .config
+
+        echo "=== 移除后的配置 ==="
+        grep -n -i "taskd" .config || echo "✅ taskd 已从配置中移除"
+       
     - name: 🔄 复制并设置必备文件
       run: |
         # ⚠️ 确保这里复制了 repositories.conf
