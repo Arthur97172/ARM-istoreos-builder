@@ -137,6 +137,26 @@ jobs:
         # 这里的解压目录匹配官方默认生成的文件夹名
         mv istoreos-imagebuilder-* imagebuilder
 
+
+    - name: 🗑️ 移除不需要的内置 LuCI 插件
+      run: |
+        cd imagebuilder
+
+        echo "=== 检查 ImageBuilder 默认软件包 ==="
+        grep -n "luci-app-tasks" .config || true
+
+        echo "=== 从默认软件包配置中移除 luci-app-tasks ==="
+
+        # 从 ImageBuilder 默认软件包列表中排除指定插件
+        sed -i 's/\bluci-app-tasks\b//g' .config
+
+        echo "=== 验证移除结果 ==="
+        if grep -q "luci-app-tasks" .config; then
+          echo "⚠️ luci-app-tasks 仍存在于 .config"
+        else
+          echo "✅ luci-app-tasks 已从 .config 中移除"
+        fi
+
     - name: 🔄 复制并设置必备文件
       run: |
         # ⚠️ 确保这里复制了 repositories.conf
