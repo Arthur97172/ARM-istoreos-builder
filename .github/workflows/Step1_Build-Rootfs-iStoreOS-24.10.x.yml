@@ -136,25 +136,6 @@ jobs:
         tar --use-compress-program=unzstd -xvf imagebuilder.tar.zst
         # 这里的解压目录匹配官方默认生成的文件夹名
         mv istoreos-imagebuilder-* imagebuilder
-
-    - name: 🗑️ 移除 ImageBuilder 内置 taskd
-      run: |
-        cd imagebuilder
-
-        echo "=== 检查 taskd 内置配置 ==="
-        grep -n -i "taskd" .config || true
-
-        # 移除 taskd 及其 LuCI 依赖库
-        sed -i '/^CONFIG_PACKAGE_taskd=y$/d' .config
-        sed -i '/^CONFIG_PACKAGE_luci-lib-taskd=y$/d' .config
-
-        echo "=== 移除后的配置 ==="
-        if grep -n -i "taskd" .config; then
-          echo "⚠️ 仍存在 taskd 相关配置，请检查"
-          exit 1
-        else
-          echo "✅ taskd 相关配置已全部移除"
-        fi
        
     - name: 🔄 复制并设置必备文件
       run: |
