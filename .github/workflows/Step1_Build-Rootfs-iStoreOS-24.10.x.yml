@@ -148,7 +148,9 @@ jobs:
         echo "=== 从默认软件包配置中移除 luci-app-tasks ==="
 
         # 从 ImageBuilder 默认软件包列表中排除指定插件
+        sed -i 's/\btaskd\b//g' .config
         sed -i 's/\bluci-app-tasks\b//g' .config
+        sed -i 's/\bluci-i18n-tasks-zh-cn\b//g' .config
 
         echo "=== 验证移除结果 ==="
         if grep -q "luci-app-tasks" .config; then
