@@ -123,19 +123,6 @@ jobs:
         # 这里的解压目录匹配官方默认生成的文件夹名
         mv istoreos-imagebuilder-* imagebuilder
 
-
-    - name: 🗑️ 配置需要移除的内置 LuCI 插件
-      run: |
-        echo "=== 配置 ImageBuilder 软件包排除列表 ==="
-
-        # 需要排除的内置软件包
-        REMOVE_PACKAGES="-luci-app-tasks"
-
-        # 传递给后续 GitHub Actions 步骤
-        echo "REMOVE_PACKAGES=${REMOVE_PACKAGES}" >> "$GITHUB_ENV"
-
-        echo "✅ 已配置排除列表：${REMOVE_PACKAGES}"
-
     - name: 🔄 复制并设置必备文件
       run: |
         # ⚠️ 确保这里复制了 repositories.conf
