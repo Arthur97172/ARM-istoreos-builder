@@ -56,10 +56,11 @@
 | Amlogic          | ✅   | Argon        | ✅    | Bandix-plus    |  ✅     |
 | Clashoo              |  ✅   | Daede                    |  ✅     | Lucky                | ✅      |
 | MosDNS              |  ✅   | Netwizard                   |  ✅     | Nikki            | ✅       |
-| Openclash              |  ✅   | Partexp                    |  ✅     | Poweroffdevice           | ✅       |
-| Rtp2httpd              |  ✅   | Tailscale                    |  ✅      | Taskplan           | ✅        |
-| Passwall              |  ✅   | Run                   |  ✅      | Adguardhome           | ✅       |
-| Online-upgrade             |  ✅   |
+| Openclash              |  ✅   | Partexp                    |  ✅     | Poweroff           | ✅       |
+| Rtp2httpd              |  ✅   | Tailscale                    |  ✅      | Tasks           | ✅        |
+| Passwall              |  ✅   | Smartnetpilot                    |  ✅      | Substore            | ✅       |
+| Online-upgrade             |  ✅   | Meshassistant                    |  ✅      | Fileassistant            | ✅       |
+| Corestatus            |  ✅   | N/A            |  ⏳      | N/A            |  ⏳     |
 
 ✅ 支持 - ⏳ 计划中 - ⭕ 不支持
 
