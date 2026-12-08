@@ -60,7 +60,7 @@
 | Rtp2httpd              |  ✅   | Tailscale                    |  ✅      | Tasks           | ✅        |
 | Passwall              |  ✅   | Smartnetpilot                    |  ✅      | Substore            | ✅       |
 | Online-upgrade             |  ✅   | Meshassistant                    |  ✅      | Fileassistant            | ✅       |
-| Corestatus            |  ✅   | N/A            |  ⏳      | N/A            |  ⏳     |
+| Corestatus            |  ✅   | FCC            |  ✅      | N/A            |  ⏳     |
 
 ✅ 支持 - ⏳ 计划中 - ⭕ 不支持
 
