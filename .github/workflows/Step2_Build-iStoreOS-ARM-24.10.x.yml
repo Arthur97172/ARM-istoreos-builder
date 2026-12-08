@@ -29,6 +29,7 @@ on:
           - chainedbox
           - cm3588-nas
           - crrc
+          - cx3566-z
           - dc-a588
           - dg3399
           - dg-nas-lite
@@ -59,6 +60,7 @@ on:
           - h88k
           - h88k-v3
           - h96-max-m2
+          - h96-tvbox
           - hd9901
           - hk1-rbox-k8s
           - houzzkit-f1
@@ -73,6 +75,7 @@ on:
           - kylin3399
           - lckfb-tspi
           - lckfb-tspi-3m
+          - lckfb-tspi-4m
           - leez
           - lubancat-1
           - lubancat-2
@@ -157,6 +160,7 @@ on:
           - s905w-w95
           - s905w-x96-mini
           - s905w-x96w
+          - s905w2-x98mini
           - s905x
           - s905x-b860h
           - s905x-nexbox-a95x
@@ -234,6 +238,7 @@ on:
           - tvi3315a
           - vontar-h618
           - vplus
+          - w152d
           - wocyber-a3
           - wxy-oect
           - wxy-oect-mod
