@@ -1077,6 +1077,9 @@ PACKAGES="$PACKAGES -wpa-supplicant-openssl"
 PACKAGES="$PACKAGES perlbase-time"
 PACKAGES="$PACKAGES tmux"
 
+#无线mesh依赖
+PACKAGES="$PACKAGES batctl-default kmod-batman-adv dawn luci-proto-batman-adv socat iw"
+
 # file/packages目录的第三方可选插件，需要则去掉注释即可
 PACKAGES="$PACKAGES luci-app-amlogic luci-i18n-amlogic-zh-cn"
 PACKAGES="$PACKAGES luci-app-ramfree luci-i18n-ramfree-zh-cn"
