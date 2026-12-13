@@ -1076,6 +1076,7 @@ PACKAGES="$PACKAGES -wpad-basic-mbedtls -wpad-mbedtls -wpad-openssl wpad-mesh-op
 PACKAGES="$PACKAGES -wpa-supplicant-openssl"
 PACKAGES="$PACKAGES perlbase-time"
 PACKAGES="$PACKAGES tmux"
+PACKAGES="$PACKAGES uhttpd luci-app-uhttpd luci-i18n-uhttpd-zh-cn"
 
 #无线mesh依赖
 PACKAGES="$PACKAGES batctl-default kmod-batman-adv dawn luci-proto-batman-adv socat iw"
