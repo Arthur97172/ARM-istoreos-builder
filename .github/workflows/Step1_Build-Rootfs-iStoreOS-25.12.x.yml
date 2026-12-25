@@ -15,13 +15,16 @@ on:
           - '20261023'
           - '20261030'
           - '20261106'
+          - '20261127'
       luci_version:
         description: "选择luci版本"
         required: true
-        default: "25.12.5"
+        default: "25.12.7"
         type: choice
         options:       
-          - '25.12.5'           
+          - '25.12.5'
+          - '25.12.6'
+          - '25.12.7'
       ipaddr:
         description: "请设置软路由的管理地址,格式:192.168.x.1"
         required: true
